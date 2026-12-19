@@ -1,0 +1,365 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Jaan ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg,#ffb6c1,#ffc0cb,#e6b8ff);
+    overflow-x: hidden;
+}
+
+.screen {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    text-align: center;
+}
+
+.card {
+    background: rgba(255,255,255,.94);
+    padding: 32px 23px;
+    border-radius: 27px;
+    max-width: 490px;
+    width: 100%;
+    box-shadow: 0 15px 50px #b8326430;
+    animation: appear 1s ease;
+}
+
+h1 {
+    color: #e91e63;
+    font-size: 35px;
+    margin: 18px 0;
+}
+
+p {
+    color: #75435c;
+    font-size: 17px;
+    line-height: 1.9;
+    margin: 18px 0;
+}
+
+.heart {
+    font-size: 65px;
+    animation: beat 1s infinite;
+}
+
+@keyframes beat {
+    50% { transform: scale(1.2); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+button {
+    border: none;
+    padding: 16px 28px;
+    border-radius: 35px;
+    background: linear-gradient(135deg,#ff4081,#e91e63);
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    margin-top: 15px;
+    box-shadow: 0 5px 20px #e91e6350;
+}
+
+button:active {
+    transform: scale(.95);
+}
+
+#second {
+    display: none;
+    background: linear-gradient(135deg,#ff9aaf,#ffb6d5,#d9a7ff);
+}
+
+.big {
+    font-size: 48px;
+    margin: 18px;
+}
+
+.message {
+    font-size: 18px;
+    line-height: 2;
+    color: #71344e;
+}
+
+.quote {
+    background: #fff0f5;
+    border-radius: 18px;
+    padding: 18px;
+    color: #c2185b;
+    font-size: 18px;
+    font-style: italic;
+    margin: 22px 0;
+    line-height: 1.7;
+}
+
+.signature {
+    color: #e91e63;
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+.small {
+    color: #bd5680;
+    font-size: 14px;
+    margin-top: 22px;
+}
+
+.floating {
+    position: fixed;
+    bottom: -50px;
+    pointer-events: none;
+    animation: floatUp 7s linear forwards;
+    z-index: 10;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- FIRST PAGE -->
+
+<section class="screen" id="first">
+<div class="card">
+
+    <div class="heart">💗</div>
+
+    <p style="color:#c2185b;font-size:18px;">
+        A little surprise from your Aseeb...
+    </p>
+
+    <h1 style="font-size:36px;">
+        For My Beautiful Jaan,
+        My Cutie Pie 🥺💗
+    </h1>
+
+    <p style="font-size:18px;">
+        Hello meri jaan, meri bacchi ❤️
+
+        <br><br>
+
+        I made this little thing specially for you.
+
+        <br><br>
+
+        I know things are not going good between us,
+        and I know you are upset with me.
+
+        <br><br>
+
+        Maybe I am not good at expressing everything
+        in words, but there are some things
+        I really want to tell you.
+
+        <br><br>
+
+        Just give me a little moment.
+        I have something from my heart for you. 🥺
+    </p>
+
+    <div style="font-size:38px;margin:20px;">
+        🌹💌🌹
+    </div>
+
+    <button onclick="surprise()">
+        Open My Heart ❤️
+    </button>
+
+    <div class="small">
+        Made specially for my bacchi by Aseeb 💗
+    </div>
+
+</div>
+</section>
+
+
+<!-- SECOND PAGE -->
+
+<section class="screen" id="second">
+<div class="card">
+
+    <div class="big">🥺❤️🌹</div>
+
+    <h1>I LOVE YOU JAAN!</h1>
+
+    <p class="message">
+
+        I'm sorry meri jaan, meri bacchi. ❤️
+
+        <br><br>
+
+        I'm really very, very sorry.
+        I know you are angry with me,
+        and maybe I have hurt you a lot.
+
+        <br><br>
+
+        But jaan, I never wanted to make you feel bad.
+        I don't know how to explain everything,
+        but I genuinely feel sorry.
+
+        <br><br>
+
+        Please forgive me for my mistakes.
+        I promise I will try my best
+        and I won't repeat them again.
+
+        <br><br>
+
+        I know only saying sorry is not enough.
+        I have to show you through my actions also,
+        and I really want to do that.
+
+        <br><br>
+
+        Jaan, I miss you so much. 🥺
+
+        I miss talking to you.
+        I miss our old conversations.
+        I miss those little moments
+        when we used to talk and laugh together.
+
+        <br><br>
+
+        I really miss the old us.
+        I miss how we used to talk with each other.
+        I hope we can slowly get that happiness back.
+
+        <br><br>
+
+        And meri bacchi, one more thing...
+
+        Please don't think that you are not
+        important to me. You are very special.
+        I care about you a lot.
+
+        <br><br>
+
+        I don't want to fight with you.
+        I don't want to win any argument.
+        I just want us to understand each other.
+
+        <br><br>
+
+        I'm missing you so much, meri jaan.
+        I wish I could explain everything
+        properly to you.
+
+        <br><br>
+
+        I LOVE YOU SO MUCH, MY CUTIE PIE. ❤️
+
+    </p>
+
+    <div class="quote">
+        "Even on difficult days,
+        you are still someone very special
+        in my heart." 💗
+    </div>
+
+    <div class="big">🌹🫂💖</div>
+
+    <h1>I'm Sorry, Jaan 🥺</h1>
+
+    <p class="message">
+
+        Please take your time.
+        I won't force you to reply or forgive me.
+
+        <br><br>
+
+        Whenever you feel comfortable,
+        I would really love to talk to you
+        and listen to everything you want to say.
+
+        <br><br>
+
+        I just want to see us happy again. ❤️
+
+    </p>
+
+    <div class="big">💗💞💗</div>
+
+    <h1>I LOVE YOU JAAN!</h1>
+
+    <p class="signature">
+        Your Aseeb ❤️
+    </p>
+
+    <p class="small">
+        A little page, but lots of feelings. 💝
+    </p>
+
+</div>
+</section>
+
+
+<script>
+function surprise() {
+
+    document.getElementById("first").style.display = "none";
+
+    document.getElementById("second").style.display = "flex";
+
+    window.scrollTo(0,0);
+
+    const emojis = [
+        "❤️","💖","💕","🌹","💗","✨","💝","🫶"
+    ];
+
+    for(let i=0; i<75; i++) {
+
+        let item = document.createElement("div");
+
+        item.className = "floating";
+
+        item.innerHTML =
+            emojis[Math.floor(Math.random()*emojis.length)];
+
+        item.style.left = Math.random()*100 + "vw";
+
+        item.style.fontSize =
+            (20+Math.random()*30) + "px";
+
+        item.style.animationDuration =
+            (4+Math.random()*5) + "s";
+
+        document.body.appendChild(item);
+
+        setTimeout(() => item.remove(), 9500);
+    }
+}
+</script>
+
+</body>
+</html>
